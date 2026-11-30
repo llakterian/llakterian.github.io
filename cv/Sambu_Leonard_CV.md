@@ -9,7 +9,7 @@ YouTube: [@tech_ale7](https://www.youtube.com/@tech_ale7) · TikTok: [@tech_ale]
 
 ## Summary
 
-I build web apps and test software for security holes before attackers find them. I've launched live apps used by farmers and businesses, reviewed the code of 20+ blockchain projects, and taken part in 60+ bug bounty programs. I also build the tooling that decides whether an AI agent is ready to ship: automatic checks, a separate reviewer model, and a baseline that never quietly moves down. I've led teams in media, education and tech, and I make tech and AI videos on YouTube ([@tech_ale7](https://www.youtube.com/@tech_ale7)) and TikTok ([@tech_ale](https://www.tiktok.com/@tech_ale)).
+I build web apps and test software for security holes before attackers find them. I've launched live apps used by farmers and businesses, taken part in 40+ web and API security programmes, and reviewed the code of 20+ blockchain protocols on EVM chains and on Starknet. I also build the tooling that decides whether an AI agent is ready to ship: automatic checks, a separate reviewer model, and a baseline that never quietly moves down. I've led teams in media, education and tech, and I make tech and AI videos on YouTube ([@tech_ale7](https://www.youtube.com/@tech_ale7)) and TikTok ([@tech_ale](https://www.tiktok.com/@tech_ale)).
 
 ***
 
@@ -18,8 +18,8 @@ I build web apps and test software for security holes before attackers find them
 | Area | What I do | Tools |
 |---|---|---|
 | **Building apps** | I build full websites and apps, from screen to database, and launch them live. | React, TypeScript, JavaScript, Node.js, Python, Flutter, REST APIs |
-| **Security testing** | I test websites and code for security holes and write clear reports on how to fix them. | OWASP Top 10, penetration testing, code review, digital forensics, Nuclei |
-| **Blockchain** | I write and review smart contracts for payments, escrow and tokens. | Solidity, Foundry, Hardhat, Slither |
+| **Security testing** | I test websites and code for security holes and write clear reports on how to fix them: session and API security, access control, and smart contracts. | OWASP Top 10, penetration testing, code review, session & API security, privilege-escalation chains, digital forensics, Nuclei |
+| **Blockchain** | I write and review smart contracts for payments, escrow and tokens, on EVM chains and on Starknet. | Solidity, Foundry, Hardhat, Slither, Cairo, scarb, starknet-foundry, starknet-devnet |
 | **AI features** | I add AI to real products (assistants, content sorting, advice tools) and keep it safe and reliable, with automatic checks, an AI reviewer and a quality gate. | Claude, Gemini, Groq, MCP, LLM evals |
 | **Cloud & launch** | I put apps online, keep them fast, and automate testing and releases. | Cloudflare, Docker, Supabase, Git, CI/CD |
 | **Leading people** | I run teams and projects, plan the work and keep clients updated. | Agile/Scrum, Jira, Trello |
@@ -36,10 +36,11 @@ I build web apps and test software for security holes before attackers find them
 - Wrote and security-tested smart contracts for client payment and escrow systems.
 
 ### Security Researcher & Bug Bounty Hunter | Independent | 2024 to Present
-- Reviewed the code of 20+ blockchain projects (DeFi, stablecoins, bridges, lending) and took part in 40+ website bug bounty programs on HackenProof, Cantina, Bugcrowd, Intigriti and Immunefi.
+- Reviewed the code of 20+ blockchain protocols (DeFi, stablecoins, bridges, lending, smart-contract wallets) and took part in 40+ web and API security programmes on HackenProof, Cantina, Bugcrowd, Intigriti, Immunefi and Mantis.
 - Had findings accepted at every severity level, including bugs that put user funds at risk, a critical leak of personal data in a company dashboard, and a flaw that let one customer change another's records. Client names stay private under disclosure agreements.
 - Back every report with working proof: automated tests on a copy of the live blockchain, or step-by-step reproductions for websites.
-- Use AI agents to speed up code reviews, then check every finding by hand before reporting it.
+- Reviewed a Starknet smart-contract wallet's session-key policy and a stablecoin's mint and redemption price guard, each with a coded PoC on a private fork or devnet; one report is submitted, one was confirmed as a real defect that the programme judged unreachable, and both are recorded with their outcomes.
+- Use AI agents to speed up code reviews, then check every finding by hand before reporting it, and keep every candidate behind an independent review pass before it goes out.
 
 ### Tech & AI Video Creator | YouTube & TikTok | Ongoing
 - Make tech explainers, AI-generated videos and blockchain-security tips on YouTube ([@tech_ale7](https://www.youtube.com/@tech_ale7)) and TikTok ([@tech_ale](https://www.tiktok.com/@tech_ale)), handling scripting, editing and sound myself.

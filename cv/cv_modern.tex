@@ -143,7 +143,7 @@
 
 % ========== SUMMARY ==========
 \section{Summary}
-I build web apps and test software for security holes before attackers find them. I've launched live apps used by farmers and businesses, reviewed the code of 20+ blockchain projects, and taken part in 60+ bug bounty programs. I also build the tooling that decides whether an AI agent is ready to ship: automatic checks, a separate reviewer model, and a baseline that never quietly moves down. I've led teams in media, education and tech, and I make tech and AI videos on YouTube (\href{https://www.youtube.com/@tech_ale7}{@tech\_ale7}) and TikTok (\href{https://www.tiktok.com/@tech_ale}{@tech\_ale}).
+I build web apps and test software for security holes before attackers find them. I've launched live apps used by farmers and businesses, taken part in 40+ web and API security programmes, and reviewed the code of 20+ blockchain protocols on EVM chains and on Starknet. I also build the tooling that decides whether an AI agent is ready to ship: automatic checks, a separate reviewer model, and a baseline that never quietly moves down. I've led teams in media, education and tech, and I make tech and AI videos on YouTube (\href{https://www.youtube.com/@tech_ale7}{@tech\_ale7}) and TikTok (\href{https://www.tiktok.com/@tech_ale}{@tech\_ale}).
 
 % ========== SKILLS ==========
 \section{Skills}
@@ -151,8 +151,8 @@ I build web apps and test software for security holes before attackers find them
 \renewcommand{\arraystretch}{1.1}
 \begin{tabular}{@{}>{\RaggedRight}p{2.9cm} >{\RaggedRight\arraybackslash}p{14.3cm}@{}}
 \skillrow{Building apps}{I build full websites and apps, from screen to database, and launch them live.}{React, TypeScript, JavaScript, Node.js, Python, Flutter, REST APIs}
-\skillrow{Security testing}{I test websites and code for security holes and write clear reports on how to fix them.}{OWASP Top 10, penetration testing, code review, digital forensics, Nuclei}
-\skillrow{Blockchain}{I write and review smart contracts for payments, escrow and tokens.}{Solidity, Foundry, Hardhat, Slither}
+\skillrow{Security testing}{I test websites and code for security holes and write clear reports on how to fix them: session and API security, access control, and smart contracts.}{OWASP Top 10, penetration testing, code review, session \& API security, privilege-escalation chains, digital forensics, Nuclei}
+\skillrow{Blockchain}{I write and review smart contracts for payments, escrow and tokens, on EVM chains and on Starknet.}{Solidity, Foundry, Hardhat, Slither, Cairo, scarb, starknet-foundry, starknet-devnet}
 \skillrow{AI features}{I add AI to real products (assistants, content sorting, advice tools) and keep it safe and reliable, with automatic checks, an AI reviewer and a quality gate.}{Claude, Gemini, Groq, MCP, LLM evals}
 \skillrow{Cloud \& launch}{I put apps online, keep them fast, and automate testing and releases.}{Cloudflare, Docker, Supabase, Git, CI/CD}
 \skillrow{Leading people}{I run teams and projects, plan the work and keep clients updated.}{Agile/Scrum, Jira, Trello}
@@ -167,16 +167,17 @@ I build web apps and test software for security holes before attackers find them
 \begin{itemize}
   \item Built and launched live business apps for Kenyan farms and dairy co-operatives (Maziwa Coop, Sambu Farm Manager), with secure logins and role-based access.
   \item Rescued a client's hacked WordPress sites: removed a hidden backdoor and 8 fake admin accounts, and cut page load time from 30+ seconds to about 1 second.
-  \item Built a system that sends Facebook and Instagram ad leads straight into the client's CRM, with no duplicates and a 90-day history.
+  \item Built a system that sends Facebook and Instagram ad leads straight into the client's CRM, deduplicated, with a 90-day history.
   \item Wrote and security-tested smart contracts for client payment and escrow systems.
 \end{itemize}
 
 \role{Security Researcher \& Bug Bounty Hunter}{Independent}{2024 to Present}
 \begin{itemize}
-  \item Reviewed the code of 20+ blockchain projects (DeFi, stablecoins, bridges, lending) and took part in 40+ website bug bounty programs on HackenProof, Cantina, Bugcrowd, Intigriti and Immunefi.
-  \item Had findings accepted at every severity level, including bugs that put user funds at risk, a critical leak of personal data in a company dashboard, and a flaw that let one customer change another's records. Client names stay private under disclosure agreements.
+  \item Reviewed the code of 20+ blockchain protocols (DeFi, stablecoins, bridges, lending, smart-contract wallets) and took part in 40+ web and API security programmes on HackenProof, Cantina, Bugcrowd, Intigriti, Immunefi and Mantis.
+  \item Had findings accepted at every severity level, from bugs that put user funds at risk to a leak of personal data in a company dashboard; client names stay private under disclosure agreements.
   \item Back every report with working proof: automated tests on a copy of the live blockchain, or step-by-step reproductions for websites.
-  \item Use AI agents to speed up code reviews, then check every finding by hand before reporting it.
+  \item Reviewed a Starknet smart-contract wallet's session-key policy and a stablecoin's price guard with coded PoCs on private forks, and record every outcome, including the reports programmes decline.
+  \item Use AI agents to speed up code reviews, then check every finding by hand and keep every candidate behind an independent review pass before submission.
 \end{itemize}
 
 \role{Tech \& AI Video Creator}{YouTube \& TikTok}{Ongoing}
@@ -187,7 +188,7 @@ I build web apps and test software for security holes before attackers find them
 \role{Project Manager}{SIZLAND Limited}{Nov 2025 to Mar 2026}
 \begin{itemize}
   \item Ran sprint planning, daily stand-ups and reviews for a blockchain development team using Jira and Trello.
-  \item Delivered a 39,000-line AI content platform and a land-escrow system, with full handover documentation.
+  \item Delivered a 39,000-line AI content platform and a land-escrow system, with handover documentation.
   \item Acted as the main link between developers, management and outside partners.
 \end{itemize}
 
@@ -204,7 +205,7 @@ I build web apps and test software for security holes before attackers find them
 \role{Technical Director \& Firm Manager}{KASS Media}{Feb 2019 to Apr 2023}
 \begin{itemize}
   \item Directed live TV broadcasts and studio production: cameras, sound, graphics, multi-camera switching and editing.
-  \item Managed technical budgets, equipment buying and suppliers for daily news, entertainment and live events; also ran logistics and building projects for the studios (2019 to 2022).
+  \item Managed technical budgets, equipment and suppliers for daily news and live events, and ran studio logistics and building projects (2019 to 2022).
   \item Trained junior staff and set up equipment maintenance routines that cut downtime by 40\%.
 \end{itemize}
 
@@ -215,11 +216,11 @@ I build web apps and test software for security holes before attackers find them
 {\small\color{printmuted}Live links below. More projects, screenshots and details at \href{https://llakterian.github.io/\#projects}{llakterian.github.io}.\par}
 
 \project{fluxharness: eval harness for AI agents}{\href{https://github.com/llakterian/flux}{github.com/llakterian/flux}}
-{Open-source mini eval harness: three agents pass typed, checked results to each other, ten deterministic guardrails score first, a separate larger model judges composition and taste, and a saved baseline turns "it worked once" into a regression check. 31 tests; a deliberately weakened copy of the workflow scores 0.000.}
+{Open-source mini eval harness: three agents pass typed, checked results to each other, ten deterministic guardrails score first, a separate model judges composition, and a saved baseline turns "it worked once" into a regression check. 31 tests; a deliberately weakened copy scores 0.000.}
 {Python, NVIDIA NIM, pytest, OpenAI-compatible API}
 
 \project{Sambu Farm Manager: farm management app}{\href{https://sambufarm-demo.pages.dev}{sambufarm-demo.pages.dev}}
-{Replaced a tea estate's paper payroll book (20 to 30 workers, 12 to 39 tonnes of tea a month). Works out piece-rate, daily and monthly pay in one place, plans livestock feed using official Kenyan nutrition tables, tracks expenses and works offline.}
+{Replaced a tea estate's paper payroll book (20 to 30 workers, 12 to 39 tonnes of tea a month): piece-rate, daily and monthly pay in one place, livestock feed planning from official Kenyan nutrition tables, expenses, works offline.}
 {React, Hono, Cloudflare Workers + D1, installable web app}
 
 \project{Maziwa Coop: dairy co-operative app}{\href{https://maziwa-coop.pages.dev}{maziwa-coop.pages.dev}}
@@ -231,7 +232,7 @@ I build web apps and test software for security holes before attackers find them
 {FastAPI, Cloudflare, Groq AI, Open-Meteo}
 
 \project{Uplift: good-news app}{\href{https://uplift.llakterian.workers.dev}{uplift.llakterian.workers.dev}}
-{Shows only positive stories, pulled from Reddit, Hacker News, Mastodon and RSS feeds and sorted by AI in English and Swahili. Installs like a phone app, works offline, sends push notifications and has a Telegram bot. Security built in: safe password storage, protected logins, rate limiting and a locked-down image proxy.}
+{Shows only positive stories from Reddit, Hacker News, Mastodon and RSS, sorted by AI in English and Swahili. Installs like a phone app, works offline, sends push notifications and has a Telegram bot. Security built in: safe password storage, protected logins, rate limiting and a locked-down image proxy.}
 {React, TypeScript, Cloudflare Workers, D1, KV, Groq AI}
 
 \project{SafeShamba: safer land buying}{\href{https://safeshamba.us.ci}{safeshamba.us.ci}}
@@ -255,7 +256,7 @@ I build web apps and test software for security holes before attackers find them
   \item CompTIA Cloud+ (CV0-003) Specialization, Coursera, in progress
   \item Digital Forensics Masterclass (DFMC+), Udemy, 2024
   \item \href{https://llakterian.github.io/Cybersecurity-Awareness-and-Innovation.pdf}{Cybersecurity Awareness and Innovation}, EIT Digital / Coursera, 2024
-  \item \href{https://llakterian.github.io/Insider-Threat-Awareness.pdf}{Insider Threat Awareness}; \href{https://llakterian.github.io/Establishing-Insider-Threat-Program.pdf}{Establishing an Insider Threat Program}; \href{https://llakterian.github.io/Maximizing-Organizational-Trust.pdf}{Maximizing Organizational Trust}; Cybersecurity Awareness, US DCSA / CDSE, 2022 to 2024
+  \item \href{https://llakterian.github.io/Insider-Threat-Awareness.pdf}{Insider Threat Awareness}; \href{https://llakterian.github.io/Establishing-Insider-Threat-Program.pdf}{Insider Threat Program}; \href{https://llakterian.github.io/Maximizing-Organizational-Trust.pdf}{Organizational Trust}; Cybersecurity Awareness, US DCSA / CDSE, 2022 to 2024
   \item Ethereum Blockchain Programming, CryptoZombies, 2022
 \end{itemize}
 {\color{printmuted}Full list with certificates: \href{https://llakterian.github.io/\#certifications}{llakterian.github.io}\par}

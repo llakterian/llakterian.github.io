@@ -529,6 +529,30 @@ button {
   border: 1px solid rgba(255, 200, 61, 0.3);
 }
 
+.finding-badge.submitted {
+  background: rgba(26, 115, 242, 0.15);
+  color: var(--accent-secondary);
+  border: 1px solid rgba(26, 115, 242, 0.3);
+}
+
+.finding-badge.confirmed {
+  background: rgba(52, 199, 89, 0.15);
+  color: var(--accent-success);
+  border: 1px solid rgba(52, 199, 89, 0.3);
+}
+
+.finding-badge.validated {
+  background: rgba(252, 76, 1, 0.15);
+  color: var(--accent-primary);
+  border: 1px solid rgba(252, 76, 1, 0.3);
+}
+
+.finding-badge.reviewed {
+  background: rgba(255, 200, 61, 0.15);
+  color: var(--accent-tertiary);
+  border: 1px solid rgba(255, 200, 61, 0.3);
+}
+
 .finding-title {
   font-family: var(--font-display);
   font-size: 18px;
