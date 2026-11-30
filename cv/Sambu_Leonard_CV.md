@@ -9,7 +9,7 @@ YouTube: [@tech_ale7](https://www.youtube.com/@tech_ale7) · TikTok: [@tech_ale]
 
 ## Summary
 
-I build web apps and test software for security holes before attackers find them. I've launched live apps used by farmers and businesses, taken part in 40+ web and API security programmes, and reviewed the code of 20+ blockchain protocols on EVM chains and on Starknet. I also build the tooling that decides whether an AI agent is ready to ship: automatic checks, a separate reviewer model, and a baseline that never quietly moves down. I've led teams in media, education and tech, and I make tech and AI videos on YouTube ([@tech_ale7](https://www.youtube.com/@tech_ale7)) and TikTok ([@tech_ale](https://www.tiktok.com/@tech_ale)).
+I build web apps and test software for security holes before attackers find them. I've launched live apps used by farmers and businesses, taken part in 40+ web and API programmes and reviewed the code of 20+ blockchain protocols. I also build the tooling that decides whether an AI agent is ready to ship: automatic checks, a separate reviewer model, and a baseline that never quietly moves down. I've led teams in media, education and tech, and I make tech and AI videos on YouTube ([@tech_ale7](https://www.youtube.com/@tech_ale7)) and TikTok ([@tech_ale](https://www.tiktok.com/@tech_ale)).
 
 ***
 
@@ -36,7 +36,7 @@ I build web apps and test software for security holes before attackers find them
 - Wrote and security-tested smart contracts for client payment and escrow systems.
 
 ### Security Researcher & Bug Bounty Hunter | Independent | 2024 to Present
-- Reviewed the code of 20+ blockchain protocols (DeFi, stablecoins, bridges, lending, smart-contract wallets) and took part in 40+ web and API security programmes on HackenProof, Cantina, Bugcrowd, Intigriti, Immunefi and Mantis.
+- Reviewed the code of 20+ blockchain protocols (DeFi, stablecoins, bridges, lending, smart-contract wallets) and took part in 40+ web and API programmes, on HackenProof, Cantina, Bugcrowd, Intigriti, Immunefi and Mantis.
 - Had findings accepted at every severity level, including bugs that put user funds at risk, a critical leak of personal data in a company dashboard, and a flaw that let one customer change another's records. Client names stay private under disclosure agreements.
 - Back every report with working proof: automated tests on a copy of the live blockchain, or step-by-step reproductions for websites.
 - Reviewed a Starknet smart-contract wallet's session-key policy and a stablecoin's mint and redemption price guard, each with a coded PoC on a private fork or devnet; one report is submitted, one was confirmed as a real defect that the programme judged unreachable, and both are recorded with their outcomes.
