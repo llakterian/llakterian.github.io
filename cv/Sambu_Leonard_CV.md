@@ -85,7 +85,7 @@ Replaced a tea estate's paper payroll book (20 to 30 workers, 12 to 39 tonnes of
 Replaced paper milk records for dairy co-operatives. Logs daily deliveries, texts each farmer a confirmation by SMS, tracks credit and produces month-end reports.
 *React, Hono, Cloudflare D1, Africa's Talking SMS*
 
-**Shambani: weather & farming advice** · [shambani-app.pages.dev](https://shambani-app.pages.dev)
+**Shambani: weather & farming advice** · [shambani.us.ci](https://shambani.us.ci)
 Weather for all 47 Kenyan counties with 7-day forecasts, plus AI farming advice based on official Kenyan agricultural guidelines.
 *FastAPI, Cloudflare, Groq AI, Open-Meteo*
 
@@ -93,7 +93,7 @@ Weather for all 47 Kenyan counties with 7-day forecasts, plus AI farming advice 
 Shows only positive stories, pulled from Reddit, Hacker News, Mastodon and RSS feeds and sorted by AI in English and Swahili. Installs like a phone app, works offline, sends push notifications and has a Telegram bot. Security built in: safe password storage, protected logins, rate limiting and a locked-down image proxy.
 *React, TypeScript, Cloudflare Workers, D1, KV, Groq AI*
 
-**SafeShamba: safer land buying** · [safeshamba.pages.dev](https://safeshamba.pages.dev)
+**SafeShamba: safer land buying** · [safeshamba.us.ci](https://safeshamba.us.ci)
 Holds a land buyer's money in a smart contract and only releases it after a notary and due-diligence checks approve each step.
 *Solidity (tested with Foundry and Slither), React, Cloudflare*
 
