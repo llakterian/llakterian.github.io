@@ -70,7 +70,7 @@
 \ifdark\pagecolor{pagebg}\fi
 \color{printtext}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.22em}
+\setlength{\parskip}{0.16em}
 
 \setlist{
   nosep,
@@ -91,7 +91,7 @@
   {}
   [\vspace{-0.45em}{\color{printborder}\rule{\textwidth}{0.6pt}}]
 
-\titlespacing{\section}{0pt}{0.55em}{0.3em}
+\titlespacing{\section}{0pt}{0.45em}{0.24em}
 
 % -------------------------------------------------------------------
 % Custom commands
@@ -173,7 +173,7 @@ I build web apps and test software for security holes before attackers find them
 
 \role{Security Researcher \& Bug Bounty Hunter}{Independent}{2024 to Present}
 \begin{itemize}
-  \item Reviewed the code of 20+ blockchain protocols (DeFi, stablecoins, bridges, lending, smart-contract wallets) and took part in 40+ web and API programmes and reviewed the code of 20+ blockchain protocols, on HackenProof, Cantina, Bugcrowd, Intigriti, Immunefi and Mantis.
+  \item Reviewed the code of 20+ blockchain protocols (DeFi, stablecoins, bridges, lending, smart-contract wallets) and took part in 40+ web and API programmes, on HackenProof, Cantina, Bugcrowd, Intigriti, Immunefi and Mantis.
   \item Had findings accepted at every severity level, from bugs that put user funds at risk to a leak of personal data in a company dashboard; client names stay private under disclosure agreements.
   \item Back every report with working proof: automated tests on a copy of the live blockchain, or step-by-step reproductions for websites.
   \item Reviewed a Starknet smart-contract wallet's session-key policy and a stablecoin's price guard with coded PoCs on private forks, and record every outcome, including the reports programmes decline.
@@ -216,15 +216,19 @@ I build web apps and test software for security holes before attackers find them
 {\small\color{printmuted}Live links below. More projects, screenshots and details at \href{https://llakterian.github.io/\#projects}{llakterian.github.io}.\par}
 
 \project{fluxharness: eval harness for AI agents}{\href{https://github.com/llakterian/flux}{github.com/llakterian/flux}}
-{Open-source mini eval harness: three agents pass typed, checked results to each other, ten deterministic guardrails score first, a separate model judges composition, and a saved baseline turns "it worked once" into a regression check. 31 tests; a deliberately weakened copy scores 0.000.}
+{Open-source mini eval harness: three agents pass typed, checked results to each other, ten deterministic guardrails score first, a separate model judges composition, and a saved baseline turns "it worked once" into a regression check. 31 tests; a weakened copy scores 0.000.}
 {Python, NVIDIA NIM, pytest, OpenAI-compatible API}
 
+\project{Taunet: bug bounty intelligence for everyone}{\href{https://taunet.pages.dev}{taunet.pages.dev}}
+{Open-source tool that reads public bug bounty pages and tells you when a new program launches, when rewards or scope change, and which ones fit your skills. Read only: no scanning, no probing. 680+ programs, live tracking, Telegram alerts.}
+{Python, SQLite, Cloudflare Pages, Telegram Bot API}
+
 \project{Sambu Farm Manager: farm management app}{\href{https://sambufarm-demo.pages.dev}{sambufarm-demo.pages.dev}}
-{Replaced a tea estate's paper payroll book (20 to 30 workers, 12 to 39 tonnes of tea a month): piece-rate, daily and monthly pay in one place, livestock feed planning from official Kenyan nutrition tables, expenses, works offline.}
+{Replaced a tea estate's paper payroll book: piece-rate, daily and monthly pay in one place, livestock feed planning from official Kenyan nutrition tables, expenses, works offline.}
 {React, Hono, Cloudflare Workers + D1, installable web app}
 
 \project{Maziwa Coop: dairy co-operative app}{\href{https://maziwa-coop.pages.dev}{maziwa-coop.pages.dev}}
-{Replaced paper milk records for dairy co-operatives. Logs daily deliveries, texts each farmer a confirmation by SMS, tracks credit and produces month-end reports.}
+{Replaced paper milk records for dairy co-operatives: logs daily deliveries, texts each farmer a confirmation by SMS, tracks credit and produces month-end reports.}
 {React, Hono, Cloudflare D1, Africa's Talking SMS}
 
 \project{Shambani: weather \& farming advice}{\href{https://shambani-app.pages.dev}{shambani-app.pages.dev}}
@@ -232,10 +236,10 @@ I build web apps and test software for security holes before attackers find them
 {FastAPI, Cloudflare, Groq AI, Open-Meteo}
 
 \project{Uplift: good-news app}{\href{https://uplift.llakterian.workers.dev}{uplift.llakterian.workers.dev}}
-{Shows only positive stories from Reddit, Hacker News, Mastodon and RSS, sorted by AI in English and Swahili. Installs like a phone app, works offline, sends push notifications and has a Telegram bot. Security built in: safe password storage, protected logins, rate limiting and a locked-down image proxy.}
+{Shows only positive stories from Reddit, Hacker News, Mastodon and RSS, sorted by AI in English and Swahili. Installs like a phone app, works offline and has a Telegram bot. Security built in: safe password storage, protected logins, rate limiting and a locked-down image proxy.}
 {React, TypeScript, Cloudflare Workers, D1, KV, Groq AI}
 
-\project{SafeShamba: safer land buying}{\href{https://safeshamba.us.ci}{safeshamba.us.ci}}
+\project{SafeShamba: safer land buying}{\href{https://safeshamba.pages.dev}{safeshamba.pages.dev}}
 {Holds a land buyer's money in a smart contract and only releases it after a notary and due-diligence checks approve each step.}
 {Solidity (tested with Foundry and Slither), React, Cloudflare}
 
@@ -244,7 +248,7 @@ I build web apps and test software for security holes before attackers find them
 {Flutter, Supabase}
 
 \project{c0bw3b Toolkit: my own security scanner}{}
-{13,000 lines of Python that automatically maps a website and checks it for common security holes, then filters out false alarms. 107 automated tests.}
+{13,000 lines of Python that map a website and check it for common security holes, then filter false alarms. 107 automated tests.}
 {Python, Nuclei}
 
 % ========== CERTIFICATIONS ==========

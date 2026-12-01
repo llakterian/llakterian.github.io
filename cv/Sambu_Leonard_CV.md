@@ -73,6 +73,10 @@ I build web apps and test software for security holes before attackers find them
 Open-source mini eval harness: three agents pass typed, checked results to each other, ten deterministic guardrails score first, a separate larger model judges composition and taste, and a saved baseline turns "it worked once" into a regression check. 31 tests; a deliberately weakened copy of the workflow scores 0.000.
 *Python, NVIDIA NIM, pytest, OpenAI-compatible API*
 
+**Taunet: bug bounty intelligence for everyone** · [taunet.pages.dev](https://taunet.pages.dev)
+Open-source tool that reads public bug bounty program pages and tells you when a new program launches, when rewards or scope change, and which programs fit your skills. Read-only by design: no scanning, no probing. 680+ programs, 1,500+ targets, live change tracking and a Telegram bot that pushes every alert. MIT licensed.
+*Python, SQLite, Cloudflare Pages, Telegram Bot API*
+
 **Sambu Farm Manager: farm management app** · [sambufarm-demo.pages.dev](https://sambufarm-demo.pages.dev)
 Replaced a tea estate's paper payroll book (20 to 30 workers, 12 to 39 tonnes of tea a month). Works out piece-rate, daily and monthly pay in one place, plans livestock feed using official Kenyan nutrition tables, tracks expenses and works offline.
 *React, Hono, Cloudflare Workers + D1, installable web app*
@@ -89,7 +93,7 @@ Weather for all 47 Kenyan counties with 7-day forecasts, plus AI farming advice 
 Shows only positive stories, pulled from Reddit, Hacker News, Mastodon and RSS feeds and sorted by AI in English and Swahili. Installs like a phone app, works offline, sends push notifications and has a Telegram bot. Security built in: safe password storage, protected logins, rate limiting and a locked-down image proxy.
 *React, TypeScript, Cloudflare Workers, D1, KV, Groq AI*
 
-**SafeShamba: safer land buying** · [safeshamba.us.ci](https://safeshamba.us.ci)
+**SafeShamba: safer land buying** · [safeshamba.pages.dev](https://safeshamba.pages.dev)
 Holds a land buyer's money in a smart contract and only releases it after a notary and due-diligence checks approve each step.
 *Solidity (tested with Foundry and Slither), React, Cloudflare*
 
