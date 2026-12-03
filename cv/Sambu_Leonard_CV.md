@@ -38,6 +38,7 @@ I build web apps and test software for security holes before attackers find them
 ### Security Researcher & Bug Bounty Hunter | Independent | 2024 to Present
 - Reviewed the code of 20+ blockchain protocols (DeFi, stablecoins, bridges, lending, smart-contract wallets) and took part in 40+ web and API programmes, on HackenProof, Cantina, Bugcrowd, Intigriti, Immunefi and Mantis.
 - Had findings accepted at every severity level, including bugs that put user funds at risk, a critical leak of personal data in a company dashboard, and a flaw that let one customer change another's records. Client names stay private under disclosure agreements.
+- Listed on the Mobile Sasa security hall of fame for five accepted reports on their live platform, covering session lifecycle, access control and payment billing.
 - Back every report with working proof: automated tests on a copy of the live blockchain, or step-by-step reproductions for websites.
 - Reviewed a Starknet smart-contract wallet's session-key policy and a stablecoin's mint and redemption price guard, each with a coded PoC on a private fork or devnet; one report is submitted, one was confirmed as a real defect that the programme judged unreachable, and both are recorded with their outcomes.
 - Use AI agents to speed up code reviews, then check every finding by hand before reporting it, and keep every candidate behind an independent review pass before it goes out.
